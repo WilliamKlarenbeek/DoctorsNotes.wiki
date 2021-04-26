@@ -1,7 +1,7 @@
 # Doctor's Notes
 ## By Raven Caravan
 
-### **Under Construction**
+**Under Construction**
 
 * [[Game Concept|Game Concept]]
 * [[Gameplay|Gameplay]]
