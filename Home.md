@@ -10,3 +10,4 @@ Welcome to the DoctorsNotes wiki!
 * [[Sound and Music|Sound and Music]]
 * [[Story and Narrative|Story and Narrative]]
 * [[Accessibility|Accessibility]]
+* [[About Us|About Us]]
