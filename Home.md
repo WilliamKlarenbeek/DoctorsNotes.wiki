@@ -1,5 +1,4 @@
 # Doctor's Notes
-## By Raven Caravan
 
 **Under Construction**
 
