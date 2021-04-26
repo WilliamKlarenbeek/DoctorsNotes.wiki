@@ -8,5 +8,5 @@ Welcome to the DoctorsNotes wiki!
 * [[User Interface and Game Controls|User Interface and Game Controls]]
 * [[Art|Art]]
 * [[Sound and Music|Sound and Music]]
-* [[Story and Narrative|Story Narrative]]
+* [[Story and Narrative|Story and Narrative]]
 * [[Accessibility|Accessibility]]
