@@ -2,7 +2,7 @@ Welcome to the DoctorsNotes wiki!
 
 **Under Construction**
 
-* [[Game Concept|game_concept]]
+* [[Game Concept|Game Concept]]
 * [[Gameplay|gameplay]]
 * [[Level/Environment Design|level_design]]
 * [[User Interface and Game Controls|ui_controls]]
