@@ -1,4 +1,4 @@
-# Contact Details
+## Contact Details
 * [[Gabriel Morgan|Gabriel Morgan]]
 * [[Shiva Gupta|Shiva Gupta]]
 * [[William Klarenbeek|William Klarenbeek]]
