@@ -3,10 +3,10 @@ Welcome to the DoctorsNotes wiki!
 **Under Construction**
 
 * [[Game Concept|Game Concept]]
-* [[Gameplay|gameplay]]
-* [[Level/Environment Design|level_design]]
-* [[User Interface and Game Controls|ui_controls]]
-* [[Art|art]]
-* [[Sound and Music|sound_music]]
-* [[Story and Narrative|story_narrative]]
-* [[Accessibility|accessibility]]
+* [[Gameplay|Gameplay]]
+* [[Level/Environment Design|Level/Environment Design]]
+* [[User Interface and Game Controls|User Interface and Game Controls]]
+* [[Art|Art]]
+* [[Sound and Music|Sound and Music]]
+* [[Story and Narrative|Story Narrative]]
+* [[Accessibility|Accessibility]]
