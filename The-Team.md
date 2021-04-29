@@ -1,6 +1,9 @@
 **Under Construction. Assignment outline for page below.**
 
 Who is in the team and what skills will they bring to your project? Roles and responsibilities.
+
+![Team and Platform](https://i.imgur.com/mPxSBf6.png)
+
 ***
 * Artist and Level Designer
   * [[Cara Dykes-Johnson|Cara Dykes-Johnson]]
