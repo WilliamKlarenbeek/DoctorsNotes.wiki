@@ -11,7 +11,7 @@ Who is in the team and what skills will they bring to your project? Roles and re
   * [[Lual Gout|Lual Gout]]
 * Writer and Narrative Designer
   * [[Ben Robertson|Ben Robertson]]
-* Programmer and Technical Artist
+* Programmer, HR Manager and Technical Artist
   * [[Gabriel Morgan|Gabriel Morgan]]
 * Programmer and UI Design
   * [[Mihai Petrescu|Mihai Petrescu]]
