@@ -2,14 +2,23 @@
 
 Who is in the team and what skills will they bring to your project? Roles and responsibilities.
 ***
-* [[Cara Dykes-Johnson|Cara Dykes-Johnson]]
-* [[Lual Gout|Lual Gout]]
-* [[Ben Robertson|Ben Robertson]]
-* [[Gabriel Morgan|Gabriel Morgan]]
-* [[Mihai Petrescu|Mihai Petrescu]]
-* [[William Klarenbeek|William Klarenbeek]]
-* [[Shiva Gupta|Shiva Gupta]]
-* [[Emiliano Pablo|Emiliano Pablo]]
-* [[Lea|Lea]]
+* Artist and Level Designer
+  * [[Cara Dykes-Johnson|Cara Dykes-Johnson]]
+* Artist and Rigger
+  * [[Lual Gout|Lual Gout]]
+* Writer and Narrative Designer
+  * [[Ben Robertson|Ben Robertson]]
+* Programmer and Technical Artist
+  * [[Gabriel Morgan|Gabriel Morgan]]
+* Programmer and UI Design
+  * [[Mihai Petrescu|Mihai Petrescu]]
+* Programmer and Producer
+  * [[William Klarenbeek|William Klarenbeek]]
+* Programmer and Artist
+  * [[Shiva Gupta|Shiva Gupta]]
+* Programmer and Sound Designer
+  * [[Emiliano Pablo|Emiliano Pablo]]
+* Volunteer Artist
+  * [[Lea|Lea]]
 ***
 [[Home|home]]
