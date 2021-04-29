@@ -1,6 +1,4 @@
-[Email](mailto:gaemorgs@gmail.com)
-
-**Phone**: _0435 289 957_
+[Email](mailto:contact@machinesbleedtoo.com)
 
 ***
 
