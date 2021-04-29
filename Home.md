@@ -11,4 +11,4 @@ _A 2021 Swinburne University Games and Interactivity Capstone Project._
 * [[Sound and Music|Sound and Music]]
 * [[Story and Narrative|Story and Narrative]]
 * [[Accessibility|Accessibility]]
-* [[About Us|About Us]]
+* [[The Team|The Team]]
