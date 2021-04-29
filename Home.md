@@ -2,8 +2,6 @@
 _A 2021 Swinburne University Games and Interactivity Capstone Project._
 
 [Original Pitch Submission](https://docs.google.com/presentation/d/1GC4aGdDtsVEvibO2n2lSZI1bRZ5OsI_KxXfqCFHqI4Q/edit?usp=sharing)
-
-***
 ***
 
 **Under Construction. Assignment outline for page below.**
