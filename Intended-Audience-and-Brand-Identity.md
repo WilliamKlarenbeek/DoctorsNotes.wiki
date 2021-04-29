@@ -6,6 +6,8 @@
 * Present an overview of your target demographic
 * Substantiate your claim with reference to government, industry or academically-sourced statistics.
 
+![Brand and Audience](https://i.imgur.com/G2VoTe6.png)
+
 ***
 
 [[Home|home]]
