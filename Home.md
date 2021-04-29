@@ -27,5 +27,5 @@ _A 2021 Swinburne University Games and Interactivity Capstone Project._
 * [[Concept Art and Visual Reference|Concept Art and Visual Reference]]
 
 
-The wiki is to be live and available by the deadline. It will be reviewed at this point and feedback will be provided. It is expected that this wiki will be kept up-to-date across the course of the Semester, and will be assessed alongside your week 13 deliverables. The structure indicated above is a starting point, and it is expected that your wikis will structurally diverge as the requirements of each project become develop over time.
+> The wiki is to be live and available by the deadline. It will be reviewed at this point and feedback will be provided. It is expected that this wiki will be kept up-to-date across the course of the Semester, and will be assessed alongside your week 13 deliverables. The structure indicated above is a starting point, and it is expected that your wikis will structurally diverge as the requirements of each project become develop over time.
 
