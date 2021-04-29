@@ -6,6 +6,8 @@ _A 2021 Swinburne University Games and Interactivity Capstone Project._
 
 **Under Construction. Assignment outline for page below.**
 
+![Wiki Outline](https://i.imgur.com/T9o4cYG.png)
+
 * Provisional logo and top-line description of the game. Keep narrative content to a minimum.
 * Index of pages in the wiki broken down into sub-sections as follows
 
