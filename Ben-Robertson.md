@@ -4,4 +4,4 @@
 
 ***
 
-[[About Us|About Us]] | [[Home|Home]]
+[[The Team|The Team]] | [[Home|Home]]
