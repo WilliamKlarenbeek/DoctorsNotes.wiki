@@ -2,7 +2,7 @@
 
 Who is in the team and what skills will they bring to your project? Roles and responsibilities.
 ***
-* [[Cara Dykes-Johnson|Cara]]
+* [[Cara Dykes-Johnson|Cara Dykes-Johnson]]
 * [[Lual Gout|Lual Gout]]
 * [[Ben Robertson|Ben Robertson]]
 * [[Gabriel Morgan|Gabriel Morgan]]
