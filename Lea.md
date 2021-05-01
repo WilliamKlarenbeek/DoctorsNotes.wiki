@@ -1,6 +1,5 @@
 [Email](mailto:leonardona2012@gmail.com) 
 
-**Phone**: -
 
 ***
 
