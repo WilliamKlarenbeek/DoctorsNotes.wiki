@@ -1,5 +1,7 @@
 ## References
+
 ### References - Games
+
 The games that helped inspire us in art directions and possible playstyles.
 ![](https://github.com/WilliamKlarenbeek/DoctorsNotes/blob/main/wiki_iamges/refrence%201.PNG)
 
@@ -22,7 +24,7 @@ Style test of Doctor:
 ![](https://github.com/WilliamKlarenbeek/DoctorsNotes/blob/main/wiki_iamges/Doc%20concept.png)
 
 ### Doctor Concept 3D by Lual
-
+![](https://github.com/WilliamKlarenbeek/DoctorsNotes/blob/main/wiki_iamges/Lual%203D%20of%20player.png)
 
 
 
