@@ -10,7 +10,7 @@
   * March 24th: Pitch Presentation.
     * Move forward with chosen game concept based on feedback from presentation.
     * Focus on documenting consistent art styles and narrative.
-    * Begin prototyping basic mechanics. 
+    * Prototype basic mechanics. 
 ### 3. [Production Phase]
   * May 2nd: Design Documentation Submission.
   * Merge working prototypes into playable toy demonstrating overall game mechanics.
