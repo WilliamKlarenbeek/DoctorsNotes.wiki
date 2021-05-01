@@ -1,4 +1,3 @@
-# Ben
 ## Narrative Designer & Writer
 
 ![Needs a shave.](https://i.imgur.com/BlXqR2Ps.jpg)
