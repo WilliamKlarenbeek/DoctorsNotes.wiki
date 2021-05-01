@@ -29,6 +29,14 @@ Patient Room part 2:
 Patient Room part 3 making cure:
 ![](https://github.com/WilliamKlarenbeek/DoctorsNotes/blob/main/wiki_iamges/Diagnosing_Sick_UI_part_3_Making_Cure.png)
 
+Map part 1:
+![](https://github.com/WilliamKlarenbeek/DoctorsNotes/blob/main/wiki_iamges/Map.png)
+
+Map part 2:
+![](https://github.com/WilliamKlarenbeek/DoctorsNotes/blob/main/wiki_iamges/Map2.png)
+
+Map part 3:
+![](https://github.com/WilliamKlarenbeek/DoctorsNotes/blob/main/wiki_iamges/Map3.png)
 
 ***
 
