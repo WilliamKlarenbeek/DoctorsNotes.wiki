@@ -1,4 +1,4 @@
-**Under Construction. Assignment outline for page below.**
+**Under Construction. Assignment outline for the page below.**
 
 Who is in the team and what skills will they bring to your project? Roles and responsibilities.
 
@@ -7,7 +7,7 @@ Who is in the team and what skills will they bring to your project? Roles and re
 ***
 * Artist and Level Designer
   * [[Cara Dykes-Johnson|Cara Dykes-Johnson]]
-* Artist and Rigger
+* 3D Asset Artist and Rigger
   * [[Lual Gout|Lual Gout]]
 * Writer and Narrative Designer
   * [[Ben Robertson|Ben Robertson]]
