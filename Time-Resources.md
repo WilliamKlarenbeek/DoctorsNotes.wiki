@@ -16,4 +16,8 @@ Each Doctor-PC starts with a finite pool of DTR. Actions taken by the player may
 ![From FTL](https://i.imgur.com/Ywt5mMgl.png)
 ![From Dragon Age: Origins](https://i.imgur.com/2Kat5ncl.jpg)
 ***
+# To-Do List:
+* Table of exact amounts of BTR and DTR provided to the player, and amounts subtracted for specific actions and events.
+* Diagrams of related processes.
+***
 [[The Machinery|The Machinery]] | [[Home|home]]
