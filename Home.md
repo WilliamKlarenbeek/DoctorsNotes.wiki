@@ -18,6 +18,9 @@ Play as a series of doctors during a plague in a decaying fantasy world. Travel 
 * [[The Schedule|The Schedule]]
 ### Additional Topics for Reference
 * [[Narrative|Narrative]]
+  * [[Super Short Mood Setting Stories|Super Short Mood Setting Stories]]  
+  * [[List of Reagents|List of Reagents]]  
+  * [[Research|Research]]  
 * [[Draft Level Design|Draft level design]]
 * [[Functional Specifications of Key Features|Functional Specifications of Key Features]]
 * [[Concept Art and Visual Reference|Concept Art and Visual Reference]]
