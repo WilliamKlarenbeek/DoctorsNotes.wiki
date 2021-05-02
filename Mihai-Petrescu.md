@@ -1,4 +1,8 @@
-[Email](mailto:102569066@student.swin.edu.au) 
+## Programmer
+
+Programmer for Doctor's Notes, converting designs into a functional game.
+
+[Email](102103192@student.swin.edu.au)
 
 ***
 
