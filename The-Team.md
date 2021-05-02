@@ -1,31 +1,23 @@
 # Team Raven Caravan
 
-**Artist and Level Designer -**
-[[Cara|Cara Dykes-Johnson]]
+Team Raven Caravan is a group of students working to create something unique with goals beyond just their assessed tasks.
+***
+**[[Ben|Ben Robertson]]** - _Writer and Narrative Designer_
 
-**3D Asset Artist and Rigger -**
-[[Lual|Lual Gout]]
+**[[Cara|Cara Dykes-Johnson]]** - _Artist and Level Designer_
 
-**Writer and Narrative Designer -**
-[[Ben|Ben Robertson]]
+**[[Emiliano|Emiliano Pablo]]** - _Programmer and Sound Designer_
 
-**Programmer, HR Manager and Technical Artist -**
-[[Gabriel|Gabriel Morgan]]
+**[[Gabriel|Gabriel Morgan]]** - _Programmer, HR Manager and Technical Artist_
 
-**Programmer and UI Design -**
-[[Mihai|Mihai Petrescu]]
+**[[Lea|Lea]]** - _Volunteer Artist_
 
-**Programmer and Producer -**
-[[William|William Klarenbeek]]
+**[[Lual|Lual Gout]]** - _3D Asset Artist and Rigger_
 
-**Programmer and Artist -**
-[[Shiva|Shiva Gupta]]
+**[[Mihai|Mihai Petrescu]]** - _Programmer and UI Design_
 
-**Programmer and Sound Designer -**
-[[Emiliano|Emiliano Pablo]]
+**[[Shiva|Shiva Gupta]]** - _Programmer and Artist_
 
-**Volunteer Artist -**
-[[Lea|Lea]]
-
+**[[William|William Klarenbeek]]** - _Programmer and Producer_
 ***
 [[Home|home]]
