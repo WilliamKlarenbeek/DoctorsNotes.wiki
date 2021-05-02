@@ -1,3 +1,4 @@
+[_Original Document_](https://docs.google.com/document/d/1SXo-0P3CCWpaUtY5tYs_0SqdBGBpM62YnHyu5j7fhsc/edit?usp=sharing)  
 # Treatments Used During The Black Death  
 ### Bloodletting
 * A common medical practice from Ancient Greece until the late 1800s; bloodletting even had a well documented methodology. Books illustrated diagrams of locations to bleed or how much blood to let for different illnesses and severity.
