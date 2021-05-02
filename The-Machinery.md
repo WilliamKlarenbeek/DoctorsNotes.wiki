@@ -7,7 +7,7 @@
 * Link these pages to and from relevant Trello cards in your team's board, so that team members working on tasks can refer easily to the documentation.
 
 ![The Machinery](https://i.imgur.com/ayXCG5H.png)
-
 ***
 
+***
 [[Home|home]]
