@@ -14,7 +14,7 @@
 * [[The Machinery|The Machinery]]
   * [[Mixing and Inventory Resources|Mixing and Inventory Resources]]
   * [[Time Resource|Time Resource]]
-  * [[Apprentice-NPC & Doctor-PC Mechanics|Apprentice-NPC & Doctor-PC Mechanics]]
+  * [Apprentice-NPC & Doctor-PC Mechanics|Apprentice-NPC & Doctor-PC Mechanics]]
 * [[Intended Audience and Brand Identity|Intended Audience and Brand Identity]]
 * [[The Schedule|The Schedule]]
 ***
