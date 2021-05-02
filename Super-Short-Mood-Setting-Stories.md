@@ -1,3 +1,4 @@
+[Original Document](https://docs.google.com/document/d/1w22XgCQSSaBfuEOyU_-OwyO9eQAEHmafCSm4NbszdJM/edit?usp=sharing)
 ***
 # Gathering Wood.
 It seems like years since the sun had shone properly. Instead, there is an endless gloomy overcast setting to the sky. Sometimes it rains and grows darker, but the low dark clouds hang over everything; a portent of the curse which has come to our lands.  
