@@ -17,17 +17,17 @@ When the player re-enters the map, their distance from the fail-state border dep
 The Player must manage their _border-time-resource_ to stay ahead of the border while acquiring portions of the solution to the _time-puzzle_ Each puzzle interaction with an NPC "patient" can provide a portion of the solution to the _plot-puzzle_ of the game "plague".  
 If they solve the _time-puzzle_ before falling behind the fail-state border the game is **won**.
 ***
-**Core Gameplay Mechanics** consist of mixing puzzle (crafting & treatment) mechanics with resource management (Inventory Resources & Time Resource).  
-[[Mixing, Shopping and Inventory Resources|Mixing, Shopping and Inventory Resources]]  
-[[Time Resources|Time Resources]]  
-[[Apprentice NPC and Doctor PC Mechanics|Apprentice NPC and Doctor PC Mechanics]]  
+**Core Gameplay Mechanics** consist of mixing puzzle (crafting & treatment) mechanics with resource management (Inventory Resources & Time Resources).  
+* [[Mixing, Shopping and Inventory Resources|Mixing, Shopping and Inventory Resources]]  
+* [[Time Resources|Time Resources]]  
+* [[Apprentice NPC and Doctor PC Mechanics|Apprentice NPC and Doctor PC Mechanics]]  
 
 **The Look** of the game will be a mixture of 3D environments and 2D characters and UI.  
-[[Draft Level Design|Draft Level Design]]  
-[[Concept Art and Visual Reference|Concept Art and Visual Reference]]
+* [[Draft Level Design|Draft Level Design]]  
+* [[Concept Art and Visual Reference|Concept Art and Visual Reference]]
 
 **The Story** of the game is a mystery. What is the cause of the plague, how can it be stopped?  
-[[Narrative|Narrative]]
+* [[Narrative|Narrative]]
 
 ***
 [[Home|home]]
