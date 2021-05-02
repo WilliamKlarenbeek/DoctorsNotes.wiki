@@ -10,7 +10,7 @@ The player's role as a doctor is to travel and attempt to cure NPC patients it e
 The apprentice-NPC, once acquired from a town event, will follow the Doctor-PC everywhere and gradually, passively gain knowledge, represented by the character art increasing in size visually. The apprentice-NPC can actively be sent to gather herb resources by the player, while the apprentice-NPC is absent they do not grow. Depending on the state of the apprentice's growth at the time of a Doctor-PC's death, the penalties inflicted on the player are reduced.  
 If the player has not acquired an apprentice-NPC at the time of a Doctor-PC death, a new Doctor-PC is created, but the game inflicts the maximum penalty on the player's resources.
 
-![](https://i.imgur.com/8hzSMd9.jpg)
+![](https://i.imgur.com/8hzSMd9l.jpg)
 ![](https://i.imgur.com/bCLAn3ol.jpg)
 
 ***
