@@ -16,6 +16,8 @@ When the player re-enters the map, their distance from the fail-state border dep
 
 The Player must manage their _border-time-resource_ to stay ahead of the border while acquiring portions of the solution to the _time-puzzle_ Each puzzle interaction with an NPC "patient" can provide a portion of the solution to the _plot-puzzle_ of the game "plague".  
 If they solve the _time-puzzle_ before falling behind the fail-state border the game is **won**.
+
+![Core Game Loop](https://i.imgur.com/fBF7XJ8.png)
 ***
 **Core Game Play** sections relating to described mechanics and rules above.
 * [[Mixing, Shopping and Inventory Resources|Mixing, Shopping and Inventory Resources]]  
