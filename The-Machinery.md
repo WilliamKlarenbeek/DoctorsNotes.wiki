@@ -18,8 +18,8 @@ The Player must manage their _border-time-resource_ to stay ahead of the border 
 If they solve the _time-puzzle_ before falling behind the fail-state border the game is **won**.
 ***
 **Core Gameplay Mechanics** consist of mixing puzzle (crafting & treatment) mechanics with resource management (Inventory Resources & Time Resource).  
-[[Mixing and Inventory Resources|Mixing and Inventory Resources]]  
-[[Time Resource|Time Resource]]  
+[[Mixing, Shopping & Inventory Resources|Mixing and Inventory Resources]]  
+[[Time Resources|Time Resources]]  
 [[Apprentice-NPC & Doctor-PC Mechanics|Apprentice-NPC & Doctor-PC Mechanics]]
 
 **The Look** of the game will be a mixture of 3D environments and 2D characters and UI.  
