@@ -11,7 +11,7 @@ The apprentice-NPC, once acquired from a town event, will follow the Doctor-PC e
 If the player has not acquired an apprentice-NPC at the time of a Doctor-PC death, a new Doctor-PC is created, but the game inflicts the maximum penalty on the player's resources.
 
 ![](https://i.imgur.com/8hzSMd9.jpg)
-![](https://i.imgur.com/bCLAn3oh.jpg)
+![](https://i.imgur.com/bCLAn3ol.jpg)
 
 ***
 [[The Machinery|The Machinery]] | [[Home|home]]
