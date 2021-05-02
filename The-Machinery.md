@@ -18,7 +18,5 @@ The Player must manage their time to stay ahead of the border while acquiring po
 **The Story** of the game is a mystery. What is the cause of the plague, how can it be stopped?  
 [[Narrative|Narrative]]
 
-
-
 ***
 [[Home|home]]
