@@ -1,6 +1,6 @@
 ## Narrative Designer & Writer
 
-![Needs a shave.](https://i.imgur.com/BlXqR2Ps.jpg)
+![Needs a shave.](https://i.imgur.com/BlXqR2P.jpg)
 
 Putting on my **Writer** hat and creating an emotionally bleak story with interesting characters. Then swapping it for my **Narrative Designer** hat and telling myself to do it again, but different!
 
