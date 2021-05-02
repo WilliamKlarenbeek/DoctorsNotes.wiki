@@ -10,17 +10,6 @@ The flora-esque nature of Doctor's Notes' plague - in that symptoms include the 
 Given the serious nature and levity of the Black Plague, and the events of inevitable disease and death throughout Doctor's Notes, emotions of dread and sorrow will be prevalent in the gaming experience. Any presence of humour will either be an indirect occurrence with the player, or very minor quirks within scarce parts of the game (i.e: Some NPC dialogue and random events) to add contrast to the overall sombre tone.
 
 ## Target Demographic
-
-
-***
- # _(positioning workshop exercise coming soon)_  ?????   
- * What makes your product unique in terms of its branding? 
- * What kinds of concepts and emotions do you aim to associate with the brand?
-
- * In this instance the brand is simultaneously the game, the developer and the publisher, who all may convey very particular characteristics that you wish to leverage. 
- * Present an overview of your target demographic 
- * Substantiate your claim with reference to government, industry or academically-sourced statistics. 
-
-![Brand and Audience](https://i.imgur.com/G2VoTe6.png) 
+Based on [insights into the casual puzzle gamer](https://www.aarki.com/insights/category-insights-casual-puzzle-games-user-demographics) we can estimate that a good portion of our target audience is Female, between the ages of 25-34 years old. Besides this vague and questionable source however and despite significant efforts on our part we have failed to source convincing academic or government references for gaming demographics related to our product. Our assumptions that an audience for a medieval-fantasy-puzzle-mystery would be mostly male and between the ages of 18-34 is entirely guesswork.
 ***
 [[Home|home]]
