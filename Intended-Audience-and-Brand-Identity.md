@@ -1,5 +1,5 @@
 **Under Construction. Assignment outline for page below.**
-
+# _(positioning workshop exercise coming soon)_  ?????  
 * What makes your product unique in terms of its branding?
 * What kinds of concepts and emotions do you aim to associate with the brand?
 * In this instance the brand is simultaneously the game, the developer and the publisher, who all may convey very particular characteristics that you wish to leverage.
