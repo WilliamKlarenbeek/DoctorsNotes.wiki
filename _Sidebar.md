@@ -19,6 +19,9 @@
 * [[The Schedule|The Schedule]]
 ***
 * [[Narrative|Narrative]]
+  * [[Super Short Mood Setting Stories|Super Short Mood Setting Stories]]  
+  * [[List of Reagents|List of Reagents]]  
+  * [[Research|Research]]  
 * [[Draft Level Design|Draft Level Design]]
 * [[Functional Specifications of Key Features|Functional Specifications of Key Features]]
 * [[Concept Art and Visual Reference|Concept Art and Visual Reference]]
