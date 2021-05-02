@@ -1,6 +1,8 @@
 # Doctors Notes
 _A 2021 Swinburne University Games and Interactivity Capstone Project._
 
+![Doctors Notes Logo](https://i.imgur.com/BUlqc6X.png)
+
 **Doctors Notes** is a bleak crafting game about death.  
 Play as a series of doctors during a plague in a decaying fantasy world. Travel across a suffering country while treating the sick, investigating the cause of the affliction, and training your apprentice. All while trying to stay ahead of the corruption and death sweeping the land. Discover the cause and cure for the plague before it ends the world as you know it. 
 
