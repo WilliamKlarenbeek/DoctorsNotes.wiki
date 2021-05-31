@@ -14,6 +14,7 @@ Play as a series of doctors during a plague in a decaying fantasy world. Travel 
   * [[Mixing, Shopping and Inventory Resources|Mixing, Shopping and Inventory Resources]]
   * [[Time Resources|Time Resources]]
   * [[Apprentice NPC and Doctor PC Mechanics|Apprentice NPC and Doctor PC Mechanics]]
+  * [[Map Systems and Linear Timer]]
 * [[Intended Audience and Brand Identity|Intended Audience and Brand Identity]]
 * [[The Schedule|The Schedule]]
 ### Additional Topics for Reference
