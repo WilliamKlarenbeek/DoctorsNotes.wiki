@@ -5,10 +5,14 @@ In a mixing scenario the player is presented with UI and art representing a room
 ### The Colour Variable
 Medicines and Reagents retain properties that are represented by colour values/ variables. Reagents relating to skin-based illnesses primarily have **red** colour values, reagents used for mixtures relating to blood have **green** and other internally medicinal reagents have **blue**. Illness-problems are also represented by combination colours and are therefore solved by combining the correct reagents to produce their colour. e.g. A problem in the lungs might be purple therefore requiring some reagents that have red and blue values.
 Specific reagents are listed in the [[Narrative|Narrative]] section of the wiki.
+![Potions of the colours red, blue, and green, with potions featuring their combined colours below](https://i.postimg.cc/T1DDmPKk/Potions.png) <br>
+<sub>Red, blue, yellow, purple, yellow, and teal potions on a table with a cauldron, mortar and pestle, and an empty beaker.</sub>
 
 ### Black Variable
 Some reagents have another variable called 'Black'. The reagent's own Black value is then added into the potion's Black value, when it is used as an ingredient for mixing. The Black value can also increase/ be created if a mixing process goes wrong _(i.e: The player lets the reagent boil in the cauldron for too long)_.
-This also determines the colour of the potion; how dark the potion will be. If the potion's Black value reaches a certain threshold and is given to the patient to drink, the patient dies.
+This also determines the colour of the potion; how dark the potion will be. If the too much Black builds up in the patient, the patient dies.
+![A black potion](https://i.postimg.cc/1tTFfF3n/Potion-Black.png) <br>
+<sub>A completely black potion on a table with a cauldron, and mortar and pestle.</sub>
 
 ## Inventory Resources.  
 Inventory resources account for the player's selection of components for mixing/treatment of patient-NPCs. These resources are acquired from **shopping** events, some random travel events, and the player-action of sending the apprentice-NPC on a gathering expedition.
