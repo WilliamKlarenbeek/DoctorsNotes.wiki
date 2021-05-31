@@ -19,13 +19,13 @@ Inventory resources account for the player's selection of components for mixing/
 
 Visually this will be represented in a tome, which can be moved on and off screen via the click of a button on the top left corner of the screen (the button itself also visually represents the tome). 
 The tome - when revealed, lists the name, image and quantity of the currently selected reagent and tool. The player can then choose which item they want to view/ select by toggling the 'left' and 'right' buttons to switch between different pages. Different categorical buttons also exist within the tome, which will direct the player between the different types of items the player can select from - since tools and reagents are segregated.
-![An example of the tome and its contents.](https://postimg.cc/ts00Jj2w)
+![An example of the tome and its contents]([![Doctor-s-Notes-Tome-Example.png](https://i.postimg.cc/Vkvz7sMf/Doctor-s-Notes-Tome-Example.png)](https://postimg.cc/ts00Jj2w))
 The tome also functions as the location from which the player will drag and drop these items in the mixing process via dragging the image of the item onto the table, thereby creating an interactive version of the item, and reducing its quantity by one (the player cannot instantiate an item if its current quantity is zero). Said item can also be dragged off the table to add it back into the tome.
 
 ## Shopping.  
 Shopping events are one of the main process for acquiring Inventory Resources.  
 Treatment of patient-NPCs and some random travel events reward the player with a currency resource. This currency can then be exchanged with merchant NPCs that may approach the Doctor-PC during town events, in exchange for various types of reagents.
-![An example of the shop UI](https://postimg.cc/YL349Rwy)
+![An example of the shop UI]([![Doctor-s-Notes-Shop-Example.png](https://i.postimg.cc/7bvSKttD/Doctor-s-Notes-Shop-Example.png)](https://postimg.cc/YL349Rwy))
 ***
 # To-Do List:  
 * Diagram(s) of mixing process.
