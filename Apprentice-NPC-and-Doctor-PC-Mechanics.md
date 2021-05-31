@@ -13,5 +13,7 @@ If the player has not acquired an apprentice-NPC at the time of a Doctor-PC deat
 ![](https://i.imgur.com/8hzSMd9l.jpg)
 ![](https://i.imgur.com/bCLAn3ol.jpg)
 
+## Apprentice System
+
 ***
 [[The Machinery|The Machinery]] | [[Home|home]]
