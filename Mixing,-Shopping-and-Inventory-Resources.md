@@ -2,11 +2,11 @@
 Mixing or treatment is the process wherein the player combines Inventory Resources (represented as herbs and similar reagents) to create potions and medicines for treating NPC patients.  
 In a mixing scenario the player is presented with UI and art representing a room with an ill patient. The player engages in an "examination" mini-game to identify the problems that need solving. Once the problems are identified the player uses their stock of reagents to create the appropriate medicines for each problem.
 
-###The Colour Variable
+### The Colour Variable
 Medicines and Reagents retain properties that are represented by colour values/ variables. Reagents relating to skin-based illnesses primarily have **red** colour values, reagents used for mixtures relating to blood have **green** and other internally medicinal reagents have **blue**. Illness-problems are also represented by combination colours and are therefore solved by combining the correct reagents to produce their colour. e.g. A problem in the lungs might be purple therefore requiring some reagents that have red and blue values.
 Specific reagents are listed in the [[Narrative|Narrative]] section of the wiki.
 
-###Black Variable
+### Black Variable
 Some reagents have another variable called 'Black'. The reagent's own Black value is then added into the potion's Black value, when it is used as an ingredient for mixing. The Black value can also increase/ be created if a mixing process goes wrong _(i.e: The player lets the reagent boil in the cauldron for too long)_.
 This also determines the colour of the potion; how dark the potion will be. If the potion's Black value reaches a certain threshold and is given to the patient to drink, the patient dies.
 
